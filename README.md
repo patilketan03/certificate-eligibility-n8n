@@ -5,7 +5,7 @@ This repository contains an **n8n workflow** that automates the entire **student
 ---
 
 ## 📸 Workflow Snapshot
-<img width="750" alt="Certificate Eligibility Workflow Snapshot" src="https://github.com/userattachments/assets/0a4d9b39-395d-4d30-819c-9a9d960195da" />
+<img width="750" alt="certificate-workflow-snapshot" src="https://github.com/user-attachments/assets/8bab26d6-f4fc-4442-83d6-26e39e9d5434" />
 
 ---
 
@@ -56,4 +56,5 @@ This repository contains an **n8n workflow** that automates the entire **student
 [Watch Here](https://github.com/patilketan03/certificate-eligibility-n8n/blob/main/certificate-workflow-demo.mp4)
 
 ---
+
 
